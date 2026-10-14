@@ -8,7 +8,7 @@ Tenho interesse na integração entre **Engenharia, Matemática, Computação e 
 
 - 🎓 Engenharia Eletrônica — UFPE
 - 💻 Programação em **C e Python**
-- 📐 Interesse em **modelagem matemática e simulação**
+- 📐 Interesse em **modelagem matemática, simulação e programação em geral**
 - 🔧 Interesse em **eletrônica, computação e tecnologia**
 - 🎨 Formação técnica em **Design Gráfico**
 - 📚 Sempre buscando desenvolver novos conhecimentos através de projetos e experiências práticas
@@ -19,48 +19,15 @@ Tenho interesse na integração entre **Engenharia, Matemática, Computação e 
 - **Python**
 - **Maple**
 - **Git & GitHub**
-- **SQL / Banco de Dados**
 
 ### Em desenvolvimento
 - **HTML**
 - **CSS**
 - **JavaScript**
 - **FastAPI**
+- **SQLite / Banco de Dados**
 - **SQLAlchemy**
 
-## 📌 Projetos
-
-### 🧪 Modelagem e Simulação da Produção de Ácido Lático
-
-Projeto de modelagem matemática e simulação numérica desenvolvido em Maple, utilizando o modelo de Luedeking-Piret com inibição pelo produto.
-
-O projeto envolve:
-
-- Sistemas de equações diferenciais
-- Modelagem matemática
-- Simulação numérica
-- Análise de parâmetros
-- Planos de fase
-- Análise de diferentes condições de operação
-
-🔗 [Ver projeto](https://github.com/c0nforti/modelagem-acido-latico-maple)
-
-### 🏨 Sistema de Gestão de Manutenção
-
-Projeto desenvolvido em equipe para gerenciamento de manutenção de um grupo de pousadas.
-
-O sistema envolve:
-
-- Banco de dados
-- API REST
-- Backend com FastAPI
-- SQLAlchemy
-- SQLite
-- Autenticação e permissões
-- Gerenciamento de manutenções
-- Arquitetura para múltiplas pousadas
-
-🔗 [Ver projeto](https://github.com/Quadrado0800/SYS-manutencao-amada)
 
 ## 📚 Formação e desenvolvimento
 
@@ -69,3 +36,4 @@ Atualmente, meu foco está no desenvolvimento da base técnica em **Engenharia E
 ## 📫 Contato
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/gabriel-conforti-b5b774235/)
+- 📱 [Instagram](https://www.instagram.com/c0nforti/)
