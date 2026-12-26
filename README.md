@@ -7,15 +7,17 @@
   <a href="https://www.linkedin.com/in/gabriel-conforti-b5b774235/"><b>LinkedIn</b></a>
 </p>
 
-## Oi, eu sou o Gabriel 👋
+## Oi, Meu nome é Gabriel Conforti
 
 **Gosto quando a teoria sai do papel e começa a funcionar.**
 
-Sou estudante de **Engenharia Eletrônica na UFPE**, em Recife. Comecei a programar de verdade já na faculdade — e foi aí que percebi o quanto eu gosto da parte em que a teoria vira alguma coisa funcionando: um modelo que simula, um programa que lê dados de verdade, um sistema que se comunica.
+Sou estudante de **Engenharia Eletrônica na UFPE**, em Recife. Comecei a programar de verdade já na faculdade, e foi aí que percebi o quanto eu gosto da parte em que a teoria vira alguma coisa funcionando: um modelo que simula, um programa que lê dados de verdade, um sistema que se comunica.
 
-Antes da engenharia, fiz o técnico em **Design Gráfico**. Essa mistura meio improvável é bem a minha cara: eu me importo tanto com o projeto funcionar quanto com ele ser bem apresentado e documentado.
+Antes da engenharia, fiz o técnico em **Design Gráfico**. 
 
-Aqui no GitHub eu registro esse processo — projetos da faculdade, estudos e experimentos. Sem pressa de parecer pronto: prefiro mostrar o que estou construindo e aprendendo de verdade.
+Quando estou programando, me importo tanto com o projeto funcionar quanto com ele ser bem apresentado e documentado.
+
+Aqui no GitHub eu registro esse processo: projetos da faculdade, estudos e experimentos. Sem pressa de parecer pronto; prefiro mostrar o que estou construindo e aprendendo de verdade, detalhando passo a passo e disponibilizando arquivos em formato explicativo.
 
 ## O que eu uso hoje
 
@@ -25,7 +27,7 @@ Aqui no GitHub eu registro esse processo — projetos da faculdade, estudos e ex
   <img src="https://skillicons.dev/icons?i=py,c" alt="Python e C" />
 </p>
 
-- **Python** — a linguagem que mais uso, em projetos acadêmicos e tratamento de dados (NumPy, Matplotlib)
+- **Python** — a linguagem que mais uso, em projetos acadêmicos e tratamento de dados (NumPy, Matplotlib, pyserial)
 - **C** — base que venho construindo desde o início do curso
 - **Maple** — aprendi em poucos dias para um projeto de modelagem (abaixo) e acabei gostando da ferramenta
 
