@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Gabriel Conforti — Engenharia Eletrônica, UFPE, Recife">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f17"/>
+      <stop offset="0.55" stop-color="#101827"/>
+      <stop offset="1" stop-color="#1a0f14"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff3b30"/>
+      <stop offset="1" stop-color="#ff9500"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+
+  <!-- circuit traces -->
+  <g fill="none" stroke="#2b3a52" stroke-width="2">
+    <path d="M760 40 H920 L970 90 H1120"/>
+    <path d="M820 280 H980 L1030 230 H1160"/>
+    <path d="M700 120 H800 L850 170 H1010"/>
+    <path d="M60 270 H210 L250 230 H360"/>
+  </g>
+  <g fill="#ff3b30">
+    <circle cx="760" cy="40" r="5"/>
+    <circle cx="1120" cy="90" r="5"/>
+    <circle cx="820" cy="280" r="5"/>
+    <circle cx="1160" cy="230" r="5"/>
+    <circle cx="700" cy="120" r="5"/>
+    <circle cx="60" cy="270" r="5"/>
+  </g>
+  <g fill="none" stroke="#3d4f6d" stroke-width="2">
+    <circle cx="1010" cy="170" r="7"/>
+    <circle cx="360" cy="230" r="7"/>
+  </g>
+
+  <text x="64" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="4" fill="#ff6b60">RECIFE · 081</text>
+  <text x="60" y="162" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#f5f7fa">Gabriel Conforti</text>
+  <rect x="64" y="184" width="120" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="64" y="228" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="25" fill="#c7d0dd">Engenharia Eletrônica · UFPE</text>
+  <text x="64" y="264" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#8fa0b5">eletrônica × matemática × computação</text>
+</svg>
