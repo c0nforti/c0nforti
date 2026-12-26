@@ -4,8 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/gabriel-conforti-b5b774235/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/c0nforti/"><b>Instagram</b></a>
+  <a href="https://www.linkedin.com/in/gabriel-conforti-b5b774235/"><b>LinkedIn</b></a>
 </p>
 
 ## Oi, eu sou o Gabriel 👋
@@ -51,4 +50,4 @@ Projeto final da disciplina de Introdução a Python em Engenharia (ES453): uma 
 ### [Validação de dados em CSV](https://github.com/c0nforti/validacao-csv-python)
 Programa em **Python** para leitura, processamento e validação de dados (CPF e cartão de crédito) em arquivos CSV. Projeto menor, mas foi um dos primeiros em que trabalhei com dados de verdade.
 
-<p align="center"><br><b>Quer trocar uma ideia sobre engenharia, programação ou algum projeto?</b><br>Me chama no <a href="https://www.linkedin.com/in/gabriel-conforti-b5b774235/">LinkedIn</a> ou no <a href="https://www.instagram.com/c0nforti/">Instagram</a>.</p>
+<p align="center"><br><b>Quer trocar uma ideia sobre engenharia, programação ou algum projeto?</b><br>Me chama no <a href="https://www.linkedin.com/in/gabriel-conforti-b5b774235/">LinkedIn</a>.</p>
