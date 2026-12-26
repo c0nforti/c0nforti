@@ -7,7 +7,7 @@
   <a href="https://www.linkedin.com/in/gabriel-conforti-b5b774235/"><b>LinkedIn</b></a>
 </p>
 
-## Oi, Meu nome é Gabriel Conforti
+## Oi, meu nome é Gabriel Conforti
 
 **Gosto quando a teoria sai do papel e começa a funcionar.**
 
